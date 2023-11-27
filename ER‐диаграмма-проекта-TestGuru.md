@@ -1,1 +1,1 @@
-![Untitled Diagram drawio](https://github.com/DAndreevskikh/Test_Guru/assets/133801191/3bdd822f-87b9-4b19-a21c-a5b90f5bbbcd)
+![Untitled Diagram(3)](https://github.com/DAndreevskikh/Test_Guru/assets/133801191/4446fb1a-7759-4883-a997-4e6b92c61266)
