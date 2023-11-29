@@ -1,1 +1,1 @@
-![Untitled Diagram(3)](https://github.com/DAndreevskikh/Test_Guru/assets/133801191/4446fb1a-7759-4883-a997-4e6b92c61266)
+![123](https://github.com/DAndreevskikh/Test_Guru/assets/133801191/2741c884-4a8e-43cf-bb27-bed69f762908)
